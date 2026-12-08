@@ -519,6 +519,11 @@ const ACCENTS = {
     box: "bg-primary/10 text-primary border-primary/20",
     text: "text-primary",
   },
+  green: {
+    bar: "bg-gradient-to-r from-green-500 via-green-400/60 to-primary/40",
+    box: "bg-green-500/10 text-green-400 border-green-500/20",
+    text: "text-green-400",
+  },
 };
 
 function ProjectCard({ project: p, index }: { project: Project; index: number }) {

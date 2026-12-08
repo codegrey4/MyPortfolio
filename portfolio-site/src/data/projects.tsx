@@ -10,9 +10,10 @@ import {
   PenTool,
   Layout,
   Palette,
+  Swords,
 } from "lucide-react";
 
-export type Accent = "red" | "blue";
+export type Accent = "red" | "blue" | "green";
 
 export type Project = {
   id: string;
@@ -35,7 +36,7 @@ export type Project = {
 
 /*
  * Projects appear on the page in this order.
- * To add a project, copy one entry (or uncomment the Kickboxing one at the bottom) and fill it in.
+ * To add a project, copy one entry  and fill it in.
  */
 export const projects: Project[] = [
   {
@@ -84,17 +85,17 @@ export const projects: Project[] = [
     demo: "https://codegrey4.github.io/JobApplicationForm/",
   },
 
-  // ── Third project: uncomment when ready (also add `Swords` to the lucide-react import above) ──
-  // {
-  //   id: "kickboxing",
-  //   title: "Kickboxing Class Simulation",
-  //   subtitle: "Python simulation & data analysis",
-  //   date: "TODO",
-  //   kind: "Simulation",
-  //   icon: <Swords className="w-5 h-5" />,
-  //   accent: "red",
-  //   description: "TODO: one or two sentences about what the simulation models and what the charts show.",
-  //   tech: ["Python", "OOP", "Matplotlib", "NumPy", "pandas"],
-  //   github: "https://github.com/codegrey4/martial-arts-simulation",
-  // },
+  {
+    id: "kickboxing",
+    title: "Kickboxing Class Simulation",
+    subtitle: "Python simulation & data analysis",
+    date: "Nov 2026",
+    kind: "Simulation",
+    icon: <Swords className="w-5 h-5" />,
+    accent: "green",
+    description:
+      "A Python simulation of a kickboxing class. A Master and students of different belt ranks move around an animated gym floor through warmup, technique practice, sparring and grading. At the end it prints a results table and draws summary graphs of accuracy, sparring points and promotions by rank.",
+    tech: ["Python", "OOP", "Matplotlib", "NumPy", "pandas"],
+    github: "https://github.com/codegrey4/martial-arts-simulation",
+  },
 ];
