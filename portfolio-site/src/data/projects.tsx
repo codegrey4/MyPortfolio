@@ -11,6 +11,11 @@ import {
   Layout,
   Palette,
   Swords,
+  Users,
+  Medal,
+  BarChart3,
+  Film,
+  Dices,
 } from "lucide-react";
 
 export type Accent = "red" | "blue" | "green";
@@ -95,6 +100,14 @@ export const projects: Project[] = [
     accent: "green",
     description:
       "A Python simulation of a kickboxing class. A Master and students of different belt ranks move around an animated gym floor through warmup, technique practice, sparring and grading. At the end it prints a results table and draws summary graphs of accuracy, sparring points and promotions by rank.",
+    features: [
+      { icon: <Film className="w-4 h-4" />, label: "Animated Class", desc: "Live Matplotlib gym floor", highlight: true },
+      { icon: <Medal className="w-4 h-4" />, label: "Belt Ranks", desc: "White to Black, each with its own skill", highlight: true },
+      { icon: <Swords className="w-4 h-4" />, label: "Sparring Rounds", desc: "Students paired by rank" },
+      { icon: <Dices className="w-4 h-4" />, label: "Random Results", desc: "Every run gives new scores" },
+      { icon: <Users className="w-4 h-4" />, label: "Three Classes", desc: "Mixed, beginners or advanced" },
+      { icon: <BarChart3 className="w-4 h-4" />, label: "Summary Graphs", desc: "Results table plus 3 charts" },
+    ],
     tech: ["Python", "OOP", "Matplotlib", "NumPy", "pandas"],
     github: "https://github.com/codegrey4/martial-arts-simulation",
   },
