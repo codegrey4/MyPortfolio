@@ -517,18 +517,18 @@ const ACCENTS = {
     card: "border-red-500/25 shadow-[0_0_30px_rgba(239,68,68,0.10)] hover:border-red-500/50 hover:shadow-[0_0_45px_rgba(239,68,68,0.22)]",
   },
   blue: {
-    bar: "bg-gradient-to-r from-primary via-blue-400 to-primary/20",
-    box: "bg-primary/10 text-primary border-primary/20",
-    text: "text-primary",
-    btn: "border-primary/40 hover:border-primary hover:text-primary hover:bg-primary/10",
-    card: "border-primary/25 shadow-[0_0_30px_rgba(100,149,237,0.10)] hover:border-primary/50 hover:shadow-[0_0_45px_rgba(100,149,237,0.22)]",
+    bar: "bg-gradient-to-r from-[#569cd6] via-[#569cd6]/60 to-primary/30",
+    box: "bg-[#569cd6]/10 text-[#569cd6] border-[#569cd6]/25",
+    text: "text-[#569cd6]",
+    btn: "border-[#569cd6]/40 hover:border-[#569cd6] hover:text-[#569cd6] hover:bg-[#569cd6]/10",
+    card: "border-[#569cd6]/25 shadow-[0_0_30px_rgba(86,156,214,0.10)] hover:border-[#569cd6]/50 hover:shadow-[0_0_45px_rgba(86,156,214,0.22)]",
   },
   green: {
-    bar: "bg-gradient-to-r from-green-500 via-green-400/60 to-primary/40",
-    box: "bg-green-500/10 text-green-400 border-green-500/20",
-    text: "text-green-400",
-    btn: "border-green-500/40 hover:border-green-400 hover:text-green-400 hover:bg-green-500/10",
-    card: "border-green-500/25 shadow-[0_0_30px_rgba(34,197,94,0.10)] hover:border-green-500/50 hover:shadow-[0_0_45px_rgba(34,197,94,0.22)]",
+    bar: "bg-gradient-to-r from-[#4ec9b0] via-[#4ec9b0]/60 to-primary/30",
+    box: "bg-[#4ec9b0]/10 text-[#4ec9b0] border-[#4ec9b0]/25",
+    text: "text-[#4ec9b0]",
+    btn: "border-[#4ec9b0]/40 hover:border-[#4ec9b0] hover:text-[#4ec9b0] hover:bg-[#4ec9b0]/10",
+    card: "border-[#4ec9b0]/25 shadow-[0_0_30px_rgba(78,201,176,0.10)] hover:border-[#4ec9b0]/50 hover:shadow-[0_0_45px_rgba(78,201,176,0.22)]",
   },
 };
 
