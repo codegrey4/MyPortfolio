@@ -513,6 +513,7 @@ const ACCENTS = {
     bar: "bg-gradient-to-r from-red-500 via-red-400/60 to-primary/40",
     box: "bg-red-500/10 text-red-400 border-red-500/20",
     text: "text-red-400",
+    tag: "bg-red-500/5 border-red-500/25 text-red-400",
     btn: "border-red-500/40 hover:border-red-400 hover:text-red-400 hover:bg-red-500/10",
     card: "border-red-500/25 shadow-[0_0_30px_rgba(239,68,68,0.10)] hover:border-red-500/50 hover:shadow-[0_0_45px_rgba(239,68,68,0.22)]",
   },
@@ -520,6 +521,7 @@ const ACCENTS = {
     bar: "bg-gradient-to-r from-[#569cd6] via-[#569cd6]/60 to-primary/30",
     box: "bg-[#569cd6]/10 text-[#569cd6] border-[#569cd6]/25",
     text: "text-[#569cd6]",
+    tag: "bg-[#569cd6]/5 border-[#569cd6]/25 text-[#569cd6]",
     btn: "border-[#569cd6]/40 hover:border-[#569cd6] hover:text-[#569cd6] hover:bg-[#569cd6]/10",
     card: "border-[#569cd6]/25 shadow-[0_0_30px_rgba(86,156,214,0.10)] hover:border-[#569cd6]/50 hover:shadow-[0_0_45px_rgba(86,156,214,0.22)]",
   },
@@ -527,6 +529,7 @@ const ACCENTS = {
     bar: "bg-gradient-to-r from-[#4ec9b0] via-[#4ec9b0]/60 to-primary/30",
     box: "bg-[#4ec9b0]/10 text-[#4ec9b0] border-[#4ec9b0]/25",
     text: "text-[#4ec9b0]",
+    tag: "bg-[#4ec9b0]/5 border-[#4ec9b0]/25 text-[#4ec9b0]",
     btn: "border-[#4ec9b0]/40 hover:border-[#4ec9b0] hover:text-[#4ec9b0] hover:bg-[#4ec9b0]/10",
     card: "border-[#4ec9b0]/25 shadow-[0_0_30px_rgba(78,201,176,0.10)] hover:border-[#4ec9b0]/50 hover:shadow-[0_0_45px_rgba(78,201,176,0.22)]",
   },
@@ -589,7 +592,7 @@ function ProjectCard({ project: p, index }: { project: Project; index: number })
         <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-border/40">
           <div className="flex flex-wrap gap-2">
             {p.tech.map((tech) => (
-              <span key={tech} className="text-xs font-mono px-3 py-1 bg-primary/5 border border-primary/20 text-primary rounded">
+              <span key={tech} className={`text-xs font-mono px-3 py-1 border rounded ${a.tag}`}>
                 {tech}
               </span>
             ))}
