@@ -2,10 +2,10 @@
 
 /* Colours and fonts carried over from the original site (dark theme, slate-blue accent). */
 @theme inline {
-  --color-background: hsl(0 0% 4%); /* #0a0a0a */
+  --color-background: hsl(225 9% 8%); /* #121316, was #0a0a0a */
   --color-foreground: hsl(0 0% 100%);
-  --color-border: hsl(0 0% 15%);
-  --color-card: hsl(0 0% 7%); /* #111 */
+  --color-border: hsl(222 8% 18%);
+  --color-card: hsl(222 10% 11.5%); /* #1a1c20, was #111 */
   --color-primary: hsl(210 25% 45%); /* slate blue */
   --color-primary-foreground: hsl(0 0% 100%);
   --color-muted: hsl(0 0% 13%);

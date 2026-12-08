@@ -88,7 +88,7 @@ export default function Home() {
       <div className="fixed inset-0 pointer-events-none z-[-2] bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-background to-background"></div>
 
       {/* ── STICKY NAV ── */}
-      <header className="fixed top-0 w-full z-50 border-b border-white/10 bg-black/70 backdrop-blur-md">
+      <header className="fixed top-0 w-full z-50 border-b border-white/10 bg-background/70 backdrop-blur-md">
         <nav className="w-full px-4 md:px-8 h-14 flex items-center justify-between gap-2">
           <a
             href="#home"
