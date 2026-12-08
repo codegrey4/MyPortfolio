@@ -513,18 +513,21 @@ const ACCENTS = {
     bar: "bg-gradient-to-r from-red-500 via-red-400/60 to-primary/40",
     box: "bg-red-500/10 text-red-400 border-red-500/20",
     text: "text-red-400",
+    btn: "border-red-500/40 hover:border-red-400 hover:text-red-400 hover:bg-red-500/10",
     card: "border-red-500/25 shadow-[0_0_30px_rgba(239,68,68,0.10)] hover:border-red-500/50 hover:shadow-[0_0_45px_rgba(239,68,68,0.22)]",
   },
   blue: {
     bar: "bg-gradient-to-r from-primary via-blue-400 to-primary/20",
     box: "bg-primary/10 text-primary border-primary/20",
     text: "text-primary",
+    btn: "border-primary/40 hover:border-primary hover:text-primary hover:bg-primary/10",
     card: "border-primary/25 shadow-[0_0_30px_rgba(100,149,237,0.10)] hover:border-primary/50 hover:shadow-[0_0_45px_rgba(100,149,237,0.22)]",
   },
   green: {
     bar: "bg-gradient-to-r from-green-500 via-green-400/60 to-primary/40",
     box: "bg-green-500/10 text-green-400 border-green-500/20",
     text: "text-green-400",
+    btn: "border-green-500/40 hover:border-green-400 hover:text-green-400 hover:bg-green-500/10",
     card: "border-green-500/25 shadow-[0_0_30px_rgba(34,197,94,0.10)] hover:border-green-500/50 hover:shadow-[0_0_45px_rgba(34,197,94,0.22)]",
   },
 };
@@ -603,9 +606,9 @@ function ProjectCard({ project: p, index }: { project: Project; index: number })
                 href={p.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-xs font-mono px-4 py-2 border border-border rounded hover:border-primary/50 hover:text-primary text-muted-foreground transition-colors group"
+                className={`inline-flex items-center gap-2 text-xs font-mono px-4 py-2 border rounded text-muted-foreground transition-colors group ${a.btn}`}
               >
-                <Github className="w-3.5 h-3.5 group-hover:text-primary" />
+                <Github className="w-3.5 h-3.5" />
                 View on GitHub
                 <ExternalLink className="w-3 h-3 opacity-50" />
               </a>
