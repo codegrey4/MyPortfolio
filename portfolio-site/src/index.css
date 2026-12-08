@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Colours and fonts carried over from the original site (dark theme, slate-blue accent). */
+@theme inline {
+  --color-background: hsl(0 0% 4%); /* #0a0a0a */
+  --color-foreground: hsl(0 0% 100%);
+  --color-border: hsl(0 0% 15%);
+  --color-card: hsl(0 0% 7%); /* #111 */
+  --color-primary: hsl(210 25% 45%); /* slate blue */
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-muted: hsl(0 0% 13%);
+  --color-muted-foreground: hsl(0 0% 65%);
+
+  --font-sans: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    color-scheme: dark;
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
