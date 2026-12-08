@@ -1,0 +1,101 @@
+import type { ReactNode } from "react";
+import {
+  Car,
+  Heart,
+  CalendarCheck,
+  Leaf,
+  Database,
+  Code2,
+  FileText,
+  PenTool,
+  Layout,
+  Palette,
+  Swords,
+} from "lucide-react";
+
+export type Accent = "red" | "blue" | "green";
+
+export type Project = {
+  id: string;
+  /** Title shown on the card. Can include markup, e.g. a coloured first word. */
+  title: ReactNode;
+  subtitle: string;
+  date: string;
+  kind: string;
+  icon: ReactNode;
+  accent: Accent;
+  description: string;
+  /** Optional feature tiles. Set highlight to colour the icon with the card's accent. */
+  features?: { icon: ReactNode; label: string; desc: string; highlight?: boolean }[];
+  tech: string[];
+  /** Optional green badge after the tech tags, e.g. "From scratch". */
+  extraBadge?: string;
+  github?: string;
+  demo?: string;
+};
+
+/*
+ * Projects appear on the page in this order.
+ * To add a project, copy one entry  and fill it in.
+ */
+export const projects: Project[] = [
+  {
+    id: "revzone",
+    title: (
+      <>
+        <span className="text-red-400">Rev</span>Zone
+      </>
+    ),
+    subtitle: "Digital Sports Car Showroom",
+    date: "Jul 2025",
+    kind: "Desktop App",
+    icon: <Car className="w-5 h-5" />,
+    accent: "red",
+    description:
+      "A fully interactive desktop application that lets users browse sports cars by type — Electric, Hybrid, or Petrol — view detailed specs, eco-performance data, and high-quality images. Features animated menus, a Wishlist system, and a test drive booking system with date and time options.",
+    features: [
+      { icon: <Car className="w-4 h-4" />, label: "Car Browser", desc: "Filter by Electric, Hybrid, Petrol", highlight: true },
+      { icon: <Heart className="w-4 h-4" />, label: "Wishlist", desc: "Save your favourite cars", highlight: true },
+      { icon: <CalendarCheck className="w-4 h-4" />, label: "Test Drive Booking", desc: "Schedule with date & time" },
+      { icon: <Leaf className="w-4 h-4" />, label: "Eco Metrics", desc: "CO2, fuel use & eco-score" },
+      { icon: <Database className="w-4 h-4" />, label: "MySQL Backend", desc: "Live car data from a database" },
+      { icon: <Code2 className="w-4 h-4" />, label: "UN Sustainability", desc: "Aligned with global goals" },
+    ],
+    tech: ["Python", "Tkinter", "MySQL", "OOP"],
+    github: "https://github.com/codegrey4/RevZone",
+  },
+  {
+    id: "jobform",
+    title: "Job Application Form",
+    subtitle: "Hand-coded web form — HTML & CSS",
+    date: "May 2026",
+    kind: "Web",
+    icon: <FileText className="w-5 h-5" />,
+    accent: "blue",
+    description:
+      "A fully hand-coded job application form built from scratch using only HTML and CSS — no generators, no templates, no frameworks. Every element was written manually, demonstrating a solid grasp of web structure and styling fundamentals.",
+    features: [
+      { icon: <PenTool className="w-4 h-4" />, label: "Hand-coded", desc: "No generators or templates used" },
+      { icon: <Layout className="w-4 h-4" />, label: "HTML Structure", desc: "Semantic, clean markup from scratch" },
+      { icon: <Palette className="w-4 h-4" />, label: "CSS Styling", desc: "Custom styling without frameworks" },
+    ],
+    tech: ["HTML", "CSS"],
+    extraBadge: "From scratch",
+    github: "https://github.com/codegrey4/JobApplicationForm",
+    demo: "https://codegrey4.github.io/JobApplicationForm/",
+  },
+
+  {
+    id: "kickboxing",
+    title: "Kickboxing Class Simulation",
+    subtitle: "Python simulation & data analysis",
+    date: "Nov 2026",
+    kind: "Simulation",
+    icon: <Swords className="w-5 h-5" />,
+    accent: "green",
+    description:
+      "A Python simulation of a kickboxing class. A Master and students of different belt ranks move around an animated gym floor through warmup, technique practice, sparring and grading. At the end it prints a results table and draws summary graphs of accuracy, sparring points and promotions by rank.",
+    tech: ["Python", "OOP", "Matplotlib", "NumPy", "pandas"],
+    github: "https://github.com/codegrey4/martial-arts-simulation",
+  },
+];
