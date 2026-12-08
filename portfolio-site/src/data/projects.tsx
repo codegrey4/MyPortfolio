@@ -61,17 +61,21 @@ export const projects: Project[] = [
     features: [
       { icon: <Car className="w-4 h-4" />, label: "Car Browser", desc: "Filter by Electric, Hybrid, Petrol", highlight: true },
       { icon: <Heart className="w-4 h-4" />, label: "Wishlist", desc: "Save your favourite cars", highlight: true },
-      { icon: <CalendarCheck className="w-4 h-4" />, label: "Test Drive Booking", desc: "Schedule with date & time" },
-      { icon: <Leaf className="w-4 h-4" />, label: "Eco Metrics", desc: "CO2, fuel use & eco-score" },
-      { icon: <Database className="w-4 h-4" />, label: "MySQL Backend", desc: "Live car data from a database" },
-      { icon: <Code2 className="w-4 h-4" />, label: "UN Sustainability", desc: "Aligned with global goals" },
+      { icon: <CalendarCheck className="w-4 h-4" />, label: "Test Drive Booking", desc: "Schedule with date & time", highlight: true },
+      { icon: <Leaf className="w-4 h-4" />, label: "Eco Metrics", desc: "CO2, fuel use & eco-score", highlight: true },
+      { icon: <Database className="w-4 h-4" />, label: "MySQL Backend", desc: "Live car data from a database", highlight: true },
+      { icon: <Code2 className="w-4 h-4" />, label: "UN Sustainability", desc: "Aligned with global goals", highlight: true },
     ],
     tech: ["Python", "Tkinter", "MySQL", "OOP"],
     github: "https://github.com/codegrey4/RevZone",
   },
   {
     id: "jobform",
-    title: "Job Application Form",
+    title: (
+      <>
+        <span className="text-primary">Job</span> Application Form
+      </>
+    ),
     subtitle: "Hand-coded web form — HTML & CSS",
     date: "May 2026",
     kind: "Web",
@@ -80,9 +84,9 @@ export const projects: Project[] = [
     description:
       "A fully hand-coded job application form built from scratch using only HTML and CSS — no generators, no templates, no frameworks. Every element was written manually, demonstrating a solid grasp of web structure and styling fundamentals.",
     features: [
-      { icon: <PenTool className="w-4 h-4" />, label: "Hand-coded", desc: "No generators or templates used" },
-      { icon: <Layout className="w-4 h-4" />, label: "HTML Structure", desc: "Semantic, clean markup from scratch" },
-      { icon: <Palette className="w-4 h-4" />, label: "CSS Styling", desc: "Custom styling without frameworks" },
+      { icon: <PenTool className="w-4 h-4" />, label: "Hand-coded", desc: "No generators or templates used", highlight: true },
+      { icon: <Layout className="w-4 h-4" />, label: "HTML Structure", desc: "Semantic, clean markup from scratch", highlight: true },
+      { icon: <Palette className="w-4 h-4" />, label: "CSS Styling", desc: "Custom styling without frameworks", highlight: true },
     ],
     tech: ["HTML", "CSS"],
     extraBadge: "From scratch",
@@ -92,7 +96,11 @@ export const projects: Project[] = [
 
   {
     id: "kickboxing",
-    title: "Kickboxing Class Simulation",
+    title: (
+      <>
+        <span className="text-green-400">Kickboxing</span> Class Simulation
+      </>
+    ),
     subtitle: "Python simulation & data analysis",
     date: "Nov 2026",
     kind: "Simulation",
@@ -103,10 +111,10 @@ export const projects: Project[] = [
     features: [
       { icon: <Film className="w-4 h-4" />, label: "Animated Class", desc: "Live Matplotlib gym floor", highlight: true },
       { icon: <Medal className="w-4 h-4" />, label: "Belt Ranks", desc: "White to Black, each with its own skill", highlight: true },
-      { icon: <Swords className="w-4 h-4" />, label: "Sparring Rounds", desc: "Students paired by rank" },
-      { icon: <Dices className="w-4 h-4" />, label: "Random Results", desc: "Every run gives new scores" },
-      { icon: <Users className="w-4 h-4" />, label: "Three Classes", desc: "Mixed, beginners or advanced" },
-      { icon: <BarChart3 className="w-4 h-4" />, label: "Summary Graphs", desc: "Results table plus 3 charts" },
+      { icon: <Swords className="w-4 h-4" />, label: "Sparring Rounds", desc: "Students paired by rank", highlight: true },
+      { icon: <Dices className="w-4 h-4" />, label: "Random Results", desc: "Every run gives new scores", highlight: true },
+      { icon: <Users className="w-4 h-4" />, label: "Three Classes", desc: "Mixed, beginners or advanced", highlight: true },
+      { icon: <BarChart3 className="w-4 h-4" />, label: "Summary Graphs", desc: "Results table plus 3 charts", highlight: true },
     ],
     tech: ["Python", "OOP", "Matplotlib", "NumPy", "pandas"],
     github: "https://github.com/codegrey4/martial-arts-simulation",
