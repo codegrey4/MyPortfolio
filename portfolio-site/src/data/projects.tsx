@@ -37,8 +37,8 @@ export type Project = {
   extraBadge?: string;
   github?: string;
   demo?: string;
-  /** Optional looping demo clip shown inside the card (file in /public), with a poster image. */
-  video?: { src: string; poster?: string };
+  /** Optional button label for the demo link, e.g. "Watch Demo". Defaults to "Live Demo". */
+  demoLabel?: string;
 };
 
 /*
@@ -120,6 +120,7 @@ export const projects: Project[] = [
     ],
     tech: ["Python", "OOP", "Matplotlib", "NumPy", "pandas"],
     github: "https://github.com/codegrey4/martial-arts-simulation",
-    video: { src: "/kickboxing-demo.mp4", poster: "/kickboxing-poster.jpg" },
+    demo: "/kickboxing-demo.mp4",
+    demoLabel: "Watch Demo",
   },
 ];
