@@ -515,6 +515,7 @@ const ACCENTS = {
     box: "bg-red-500/10 text-red-400 border-red-500/20",
     text: "text-red-400",
     tag: "bg-red-500/5 border-red-500/25 text-red-400",
+    solid: "bg-red-400 hover:bg-red-300",
     btn: "border-red-500/40 hover:border-red-400 hover:text-red-400 hover:bg-red-500/10",
     card: "border-red-500/25 shadow-[0_0_30px_rgba(239,68,68,0.10)] hover:border-red-500/50 hover:shadow-[0_0_45px_rgba(239,68,68,0.22)]",
   },
@@ -523,6 +524,7 @@ const ACCENTS = {
     box: "bg-[#569cd6]/10 text-[#569cd6] border-[#569cd6]/25",
     text: "text-[#569cd6]",
     tag: "bg-[#569cd6]/5 border-[#569cd6]/25 text-[#569cd6]",
+    solid: "bg-[#569cd6] hover:bg-[#7ab3e3]",
     btn: "border-[#569cd6]/40 hover:border-[#569cd6] hover:text-[#569cd6] hover:bg-[#569cd6]/10",
     card: "border-[#569cd6]/25 shadow-[0_0_30px_rgba(86,156,214,0.10)] hover:border-[#569cd6]/50 hover:shadow-[0_0_45px_rgba(86,156,214,0.22)]",
   },
@@ -531,6 +533,7 @@ const ACCENTS = {
     box: "bg-[#4ec9b0]/10 text-[#4ec9b0] border-[#4ec9b0]/25",
     text: "text-[#4ec9b0]",
     tag: "bg-[#4ec9b0]/5 border-[#4ec9b0]/25 text-[#4ec9b0]",
+    solid: "bg-[#4ec9b0] hover:bg-[#72dac5]",
     btn: "border-[#4ec9b0]/40 hover:border-[#4ec9b0] hover:text-[#4ec9b0] hover:bg-[#4ec9b0]/10",
     card: "border-[#4ec9b0]/25 shadow-[0_0_30px_rgba(78,201,176,0.10)] hover:border-[#4ec9b0]/50 hover:shadow-[0_0_45px_rgba(78,201,176,0.22)]",
   },
@@ -622,7 +625,7 @@ function ProjectCard({ project: p, index }: { project: Project; index: number })
                 href={p.demo}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-xs font-mono px-4 py-2 bg-primary text-primary-foreground rounded hover:bg-primary/90 transition-colors font-bold"
+                className={`inline-flex items-center gap-2 text-xs font-mono px-4 py-2 text-background rounded transition-colors font-bold ${a.solid}`}
               >
                 {p.demoLabel ? <Play className="w-3.5 h-3.5" /> : <ExternalLink className="w-3.5 h-3.5" />}
                 {p.demoLabel ?? "Live Demo"}
