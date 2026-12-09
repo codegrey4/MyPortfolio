@@ -257,7 +257,7 @@ export default function Home() {
                 <img src="/revzone-car.jpeg" alt="RevZone sports car" className="w-full h-36 object-cover opacity-50" />
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent"></div>
                 <div className="absolute bottom-3 left-4 font-mono text-xs text-red-400">
-                  // RevZone — latest project
+                  // RevZone — featured project
                 </div>
               </div>
             </motion.div>
