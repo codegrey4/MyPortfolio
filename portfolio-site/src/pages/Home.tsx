@@ -514,6 +514,7 @@ const ACCENTS = {
     box: "bg-red-500/10 text-red-400 border-red-500/20",
     text: "text-red-400",
     tag: "bg-red-500/5 border-red-500/25 text-red-400",
+    frame: "border-red-500/40",
     btn: "border-red-500/40 hover:border-red-400 hover:text-red-400 hover:bg-red-500/10",
     card: "border-red-500/25 shadow-[0_0_30px_rgba(239,68,68,0.10)] hover:border-red-500/50 hover:shadow-[0_0_45px_rgba(239,68,68,0.22)]",
   },
@@ -522,6 +523,7 @@ const ACCENTS = {
     box: "bg-[#569cd6]/10 text-[#569cd6] border-[#569cd6]/25",
     text: "text-[#569cd6]",
     tag: "bg-[#569cd6]/5 border-[#569cd6]/25 text-[#569cd6]",
+    frame: "border-[#569cd6]/40",
     btn: "border-[#569cd6]/40 hover:border-[#569cd6] hover:text-[#569cd6] hover:bg-[#569cd6]/10",
     card: "border-[#569cd6]/25 shadow-[0_0_30px_rgba(86,156,214,0.10)] hover:border-[#569cd6]/50 hover:shadow-[0_0_45px_rgba(86,156,214,0.22)]",
   },
@@ -530,6 +532,7 @@ const ACCENTS = {
     box: "bg-[#4ec9b0]/10 text-[#4ec9b0] border-[#4ec9b0]/25",
     text: "text-[#4ec9b0]",
     tag: "bg-[#4ec9b0]/5 border-[#4ec9b0]/25 text-[#4ec9b0]",
+    frame: "border-[#4ec9b0]/40",
     btn: "border-[#4ec9b0]/40 hover:border-[#4ec9b0] hover:text-[#4ec9b0] hover:bg-[#4ec9b0]/10",
     card: "border-[#4ec9b0]/25 shadow-[0_0_30px_rgba(78,201,176,0.10)] hover:border-[#4ec9b0]/50 hover:shadow-[0_0_45px_rgba(78,201,176,0.22)]",
   },
@@ -567,6 +570,22 @@ function ProjectCard({ project: p, index }: { project: Project; index: number })
         </div>
 
         <p className="text-muted-foreground leading-relaxed mb-8 max-w-3xl">{p.description}</p>
+
+        {p.video && (
+          <div className={`mb-8 max-w-3xl rounded-xl overflow-hidden border ${a.frame}`}>
+            <video
+              src={p.video.src}
+              poster={p.video.poster}
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="auto"
+              aria-label="Short demo of the simulation running"
+              className="w-full h-auto block"
+            />
+          </div>
+        )}
 
         {p.features && p.features.length > 0 && (
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
