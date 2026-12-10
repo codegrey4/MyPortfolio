@@ -43,28 +43,21 @@ const HERO_BG =
 const ABOUT_IMG =
   "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80";
 
-type Logo = { icon: SimpleIcon; color?: string; wide?: boolean };
+type Logo = { icon: SimpleIcon };
 
 const skills: { name: string; logos: Logo[]; desc: string; learning?: boolean }[] = [
   { name: "Python", logos: [{ icon: siPython }], desc: "Logic & Automation" },
-  { name: "SQL", logos: [{ icon: siMysql, wide: true }], desc: "Data Management" },
-  // The official CSS purple is very dark on a dark card, so it is lightened a little.
-  { name: "HTML/CSS", logos: [{ icon: siHtml5 }, { icon: siCss, color: "#9b7bd8" }], desc: "Structure & Style" },
+  { name: "SQL", logos: [{ icon: siMysql }], desc: "Data Management" },
+  { name: "HTML/CSS", logos: [{ icon: siHtml5 }, { icon: siCss }], desc: "Structure & Style" },
   { name: "JavaScript", logos: [{ icon: siJavascript }], desc: "Currently Learning", learning: true },
 ];
 
-/** Official brand logo (from simple-icons), drawn as an inline SVG in its brand colour. */
-function BrandLogo({ icon, color, wide, size = 28 }: Logo & { size?: number }) {
-  // Wordmark-style logos (like MySQL) are much wider than tall, so crop the box and draw them larger.
+const LOGO_SIZE = 44; // every logo is drawn in the same square so they all look the same size
+
+/** Official brand logo (from simple-icons), drawn as an inline SVG in its own brand colour. */
+function BrandLogo({ icon }: Logo) {
   return (
-    <svg
-      role="img"
-      aria-label={icon.title}
-      viewBox={wide ? "0 3.8 24 16.4" : "0 0 24 24"}
-      width={wide ? size * 1.8 : size}
-      height={wide ? size * 1.23 : size}
-      fill={color ?? `#${icon.hex}`}
-    >
+    <svg role="img" aria-label={icon.title} viewBox="0 0 24 24" width={LOGO_SIZE} height={LOGO_SIZE} fill={`#${icon.hex}`}>
       <path d={icon.path} />
     </svg>
   );
@@ -378,9 +371,9 @@ export default function Home() {
                 } hover:shadow-[0_0_20px_rgba(100,149,237,0.1)] transition-all`}
               >
                 <div className="flex justify-between items-start mb-4">
-                  <div className="px-3 h-16 bg-background rounded-lg border border-border flex items-center gap-2.5">
+                  <div className="flex items-center gap-3 h-12">
                     {skill.logos.map((l) => (
-                      <BrandLogo key={l.icon.slug} icon={l.icon} color={l.color} wide={l.wide} size={28} />
+                      <BrandLogo key={l.icon.slug} icon={l.icon} />
                     ))}
                   </div>
                   {skill.learning && (
