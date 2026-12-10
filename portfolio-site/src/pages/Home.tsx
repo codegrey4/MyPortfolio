@@ -94,9 +94,10 @@ export default function Home() {
           <a
             href="#home"
             onClick={(e) => scrollTo(e, "#home")}
-            className="font-mono font-bold text-lg tracking-tighter text-primary shrink-0"
+            aria-label="KS, back to top"
+            className="w-9 h-9 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-mono font-bold text-sm shrink-0 hover:opacity-90 transition-opacity"
           >
-            KS<span className="text-muted-foreground animate-pulse">_</span>
+            KS
           </a>
 
           <div className="flex items-center gap-1 sm:gap-4 overflow-x-auto scrollbar-none">
