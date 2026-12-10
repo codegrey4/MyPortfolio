@@ -211,7 +211,7 @@ export default function Home() {
                 <div className="p-5 font-mono text-[13px] sm:text-sm leading-7">
                   <div>
                     <span className="text-blue-400">class</span>{" "}
-                    <span className="text-green-400">Person</span>
+                    <span className="text-green-400">Profile</span>
                     <span className="text-muted-foreground">:</span>
                   </div>
                   <div className="ml-4">
