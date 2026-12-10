@@ -2,15 +2,11 @@ import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import {
   Terminal,
-  Code2,
   Gamepad2,
   Trophy,
   Mail,
   ChevronDown,
   Activity,
-  Braces,
-  Database,
-  Globe,
   Crosshair,
   Zap,
   Target,
@@ -19,6 +15,7 @@ import {
   ExternalLink,
   Play,
 } from "lucide-react";
+import { siPython, siMysql, siHtml5, siCss, siJavascript, type SimpleIcon } from "simple-icons";
 import { projects, type Project } from "../data/projects";
 
 // ── Editable content ──────────────────────────────────────────────
@@ -46,12 +43,32 @@ const HERO_BG =
 const ABOUT_IMG =
   "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80";
 
-const skills = [
-  { name: "Python", icon: <Code2 />, desc: "Logic & Automation" },
-  { name: "SQL", icon: <Database />, desc: "Data Management" },
-  { name: "HTML/CSS", icon: <Globe />, desc: "Structure & Style" },
-  { name: "JavaScript", icon: <Braces />, desc: "Currently Learning", learning: true },
+type Logo = { icon: SimpleIcon; color?: string; wide?: boolean };
+
+const skills: { name: string; logos: Logo[]; desc: string; learning?: boolean }[] = [
+  { name: "Python", logos: [{ icon: siPython }], desc: "Logic & Automation" },
+  { name: "SQL", logos: [{ icon: siMysql, wide: true }], desc: "Data Management" },
+  // The official CSS purple is very dark on a dark card, so it is lightened a little.
+  { name: "HTML/CSS", logos: [{ icon: siHtml5 }, { icon: siCss, color: "#9b7bd8" }], desc: "Structure & Style" },
+  { name: "JavaScript", logos: [{ icon: siJavascript }], desc: "Currently Learning", learning: true },
 ];
+
+/** Official brand logo (from simple-icons), drawn as an inline SVG in its brand colour. */
+function BrandLogo({ icon, color, wide, size = 28 }: Logo & { size?: number }) {
+  // Wordmark-style logos (like MySQL) are much wider than tall, so crop the box and draw them larger.
+  return (
+    <svg
+      role="img"
+      aria-label={icon.title}
+      viewBox={wide ? "0 3.8 24 16.4" : "0 0 24 24"}
+      width={wide ? size * 1.8 : size}
+      height={wide ? size * 1.23 : size}
+      fill={color ?? `#${icon.hex}`}
+    >
+      <path d={icon.path} />
+    </svg>
+  );
+}
 
 const scrollTo = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
   e.preventDefault();
@@ -361,11 +378,10 @@ export default function Home() {
                 } hover:shadow-[0_0_20px_rgba(100,149,237,0.1)] transition-all`}
               >
                 <div className="flex justify-between items-start mb-4">
-                  <div className="p-3 bg-background rounded-lg border border-border">
-                    {React.cloneElement(skill.icon as React.ReactElement<{ className?: string; size?: number }>, {
-                      className: skill.learning ? "text-primary" : "text-foreground",
-                      size: 20,
-                    })}
+                  <div className="px-3 h-16 bg-background rounded-lg border border-border flex items-center gap-2.5">
+                    {skill.logos.map((l) => (
+                      <BrandLogo key={l.icon.slug} icon={l.icon} color={l.color} wide={l.wide} size={28} />
+                    ))}
                   </div>
                   {skill.learning && (
                     <span className="text-[10px] uppercase font-mono px-2 py-1 bg-primary/20 text-primary rounded-full animate-pulse">
