@@ -89,13 +89,13 @@ export default function Home() {
       <div className="fixed inset-0 pointer-events-none z-[-2] bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-background to-background"></div>
 
       {/* ── STICKY NAV ── */}
-      <header className="fixed top-0 w-full z-50 border-b border-[#cdbf9f] bg-[#efe4cd]/95 backdrop-blur-md shadow-[0_4px_24px_rgba(0,0,0,0.35)]">
+      <header className="fixed top-0 w-full z-50 border-b border-white/10 bg-background/70 backdrop-blur-md">
         <nav className="w-full px-4 md:px-8 h-16 flex items-center justify-between gap-2">
           <a
             href="#home"
             onClick={(e) => scrollTo(e, "#home")}
             aria-label="KS, back to top"
-            className="w-10 h-10 rounded-full bg-[#14213d] text-[#f3ead8] flex items-center justify-center font-serif font-bold text-lg shrink-0 hover:opacity-90 transition-opacity"
+            className="w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-serif font-bold text-lg shrink-0 hover:opacity-90 transition-opacity"
           >
             KS
           </a>
@@ -108,8 +108,8 @@ export default function Home() {
                 onClick={(e) => scrollTo(e, item.href)}
                 className={`whitespace-nowrap text-xs sm:text-[15px] font-mono uppercase tracking-[0.03em] sm:tracking-[0.14em] px-1.5 sm:px-2 py-1.5 rounded transition-colors duration-200 ${
                   activeSection === item.href.slice(1)
-                    ? "text-[#14213d] font-bold bg-[#14213d]/10 border-b-2 border-[#14213d]"
-                    : "text-[#5a5f73] hover:text-[#14213d]"
+                    ? "text-primary bg-primary/10 border-b-2 border-primary"
+                    : "text-muted-foreground hover:text-foreground"
                 }`}
               >
                 {item.name}
@@ -146,7 +146,7 @@ export default function Home() {
                 </span>
               </div>
 
-              <h1 className="leading-[0.95] mb-6 font-serif font-bold">
+              <h1 className="leading-none mb-6" style={{ fontFamily: "'Black Ops One', sans-serif" }}>
                 <span
                   className="block"
                   style={{
@@ -156,10 +156,10 @@ export default function Home() {
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
-                    letterSpacing: "-0.01em",
+                    letterSpacing: "0.03em",
                   }}
                 >
-                  Khadija
+                  KHADIJA
                 </span>
                 <span
                   className="block"
@@ -170,10 +170,10 @@ export default function Home() {
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
-                    letterSpacing: "-0.01em",
+                    letterSpacing: "0.03em",
                   }}
                 >
-                  Shiraz
+                  SHIRAZ
                 </span>
               </h1>
 
