@@ -106,13 +106,13 @@ export default function Home() {
                 key={item.name}
                 href={item.href}
                 onClick={(e) => scrollTo(e, item.href)}
-                className={`whitespace-nowrap text-xs sm:text-sm font-mono px-2 py-1 rounded transition-colors duration-200 ${
+                className={`whitespace-nowrap text-[11px] sm:text-sm font-mono uppercase tracking-[0.04em] sm:tracking-[0.14em] px-1.5 sm:px-2 py-1 rounded transition-colors duration-200 ${
                   activeSection === item.href.slice(1)
                     ? "text-primary bg-primary/10 border-b-2 border-primary"
                     : "text-muted-foreground hover:text-foreground"
                 }`}
               >
-                // {item.name}
+                {item.name}
               </a>
             ))}
           </div>
