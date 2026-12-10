@@ -95,7 +95,7 @@ export default function Home() {
             href="#home"
             onClick={(e) => scrollTo(e, "#home")}
             aria-label="KS, back to top"
-            className="w-9 h-9 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-mono font-bold text-sm shrink-0 hover:opacity-90 transition-opacity"
+            className="w-9 h-9 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-serif font-bold text-base shrink-0 hover:opacity-90 transition-opacity"
           >
             KS
           </a>
@@ -146,7 +146,7 @@ export default function Home() {
                 </span>
               </div>
 
-              <h1 className="leading-none mb-6" style={{ fontFamily: "'Black Ops One', sans-serif" }}>
+              <h1 className="leading-[0.95] mb-6 font-serif font-bold">
                 <span
                   className="block"
                   style={{
@@ -156,10 +156,10 @@ export default function Home() {
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
-                    letterSpacing: "0.03em",
+                    letterSpacing: "-0.01em",
                   }}
                 >
-                  KHADIJA
+                  Khadija
                 </span>
                 <span
                   className="block"
@@ -170,10 +170,10 @@ export default function Home() {
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
-                    letterSpacing: "0.03em",
+                    letterSpacing: "-0.01em",
                   }}
                 >
-                  SHIRAZ
+                  Shiraz
                 </span>
               </h1>
 
