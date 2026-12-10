@@ -19,7 +19,6 @@ import {
 import pythonLogo from "../assets/logos/python.svg";
 import mysqlLogo from "../assets/logos/mysql.svg";
 import html5Logo from "../assets/logos/html5.svg";
-import css3Logo from "../assets/logos/css3.svg";
 import javascriptLogo from "../assets/logos/javascript.svg";
 import { projects, type Project } from "../data/projects";
 
@@ -57,14 +56,13 @@ const skills: { name: string; logos: Logo[]; desc: string; learning?: boolean }[
     name: "HTML/CSS",
     logos: [
       { src: html5Logo, alt: "HTML5 logo" },
-      { src: css3Logo, alt: "CSS3 logo" },
     ],
     desc: "Structure & Style",
   },
   { name: "JavaScript", logos: [{ src: javascriptLogo, alt: "JavaScript logo" }], desc: "Currently Learning", learning: true },
 ];
 
-const LOGO_SIZE = 44; // every logo is drawn in the same square so they all look the same size
+const LOGO_SIZE = 32; // every logo is drawn in the same square so they all look the same size
 
 const scrollTo = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
   e.preventDefault();
@@ -374,7 +372,7 @@ export default function Home() {
                 } hover:shadow-[0_0_20px_rgba(100,149,237,0.1)] transition-all`}
               >
                 <div className="flex justify-between items-start mb-4">
-                  <div className="flex items-center gap-3 h-12">
+                  <div className="flex items-center gap-3 h-10">
                     {skill.logos.map((l) => (
                       <img key={l.alt} src={l.src} alt={l.alt} width={LOGO_SIZE} height={LOGO_SIZE} className="object-contain" />
                     ))}
