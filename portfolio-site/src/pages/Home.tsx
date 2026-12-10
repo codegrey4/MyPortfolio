@@ -15,7 +15,12 @@ import {
   ExternalLink,
   Play,
 } from "lucide-react";
-import { siPython, siMysql, siHtml5, siCss, siJavascript, type SimpleIcon } from "simple-icons";
+// Full-colour logos (MIT-licensed, from the Devicon set). Files live in src/assets/logos.
+import pythonLogo from "../assets/logos/python.svg";
+import mysqlLogo from "../assets/logos/mysql.svg";
+import html5Logo from "../assets/logos/html5.svg";
+import css3Logo from "../assets/logos/css3.svg";
+import javascriptLogo from "../assets/logos/javascript.svg";
 import { projects, type Project } from "../data/projects";
 
 // ── Editable content ──────────────────────────────────────────────
@@ -43,25 +48,23 @@ const HERO_BG =
 const ABOUT_IMG =
   "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80";
 
-type Logo = { icon: SimpleIcon };
+type Logo = { src: string; alt: string };
 
 const skills: { name: string; logos: Logo[]; desc: string; learning?: boolean }[] = [
-  { name: "Python", logos: [{ icon: siPython }], desc: "Logic & Automation" },
-  { name: "SQL", logos: [{ icon: siMysql }], desc: "Data Management" },
-  { name: "HTML/CSS", logos: [{ icon: siHtml5 }, { icon: siCss }], desc: "Structure & Style" },
-  { name: "JavaScript", logos: [{ icon: siJavascript }], desc: "Currently Learning", learning: true },
+  { name: "Python", logos: [{ src: pythonLogo, alt: "Python logo" }], desc: "Logic & Automation" },
+  { name: "SQL", logos: [{ src: mysqlLogo, alt: "MySQL logo" }], desc: "Data Management" },
+  {
+    name: "HTML/CSS",
+    logos: [
+      { src: html5Logo, alt: "HTML5 logo" },
+      { src: css3Logo, alt: "CSS3 logo" },
+    ],
+    desc: "Structure & Style",
+  },
+  { name: "JavaScript", logos: [{ src: javascriptLogo, alt: "JavaScript logo" }], desc: "Currently Learning", learning: true },
 ];
 
 const LOGO_SIZE = 44; // every logo is drawn in the same square so they all look the same size
-
-/** Official brand logo (from simple-icons), drawn as an inline SVG in its own brand colour. */
-function BrandLogo({ icon }: Logo) {
-  return (
-    <svg role="img" aria-label={icon.title} viewBox="0 0 24 24" width={LOGO_SIZE} height={LOGO_SIZE} fill={`#${icon.hex}`}>
-      <path d={icon.path} />
-    </svg>
-  );
-}
 
 const scrollTo = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
   e.preventDefault();
@@ -373,7 +376,7 @@ export default function Home() {
                 <div className="flex justify-between items-start mb-4">
                   <div className="flex items-center gap-3 h-12">
                     {skill.logos.map((l) => (
-                      <BrandLogo key={l.icon.slug} icon={l.icon} />
+                      <img key={l.alt} src={l.src} alt={l.alt} width={LOGO_SIZE} height={LOGO_SIZE} className="object-contain" />
                     ))}
                   </div>
                   {skill.learning && (
