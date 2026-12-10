@@ -1,18 +1,19 @@
 @import "tailwindcss";
 
-/* Colours and fonts carried over from the original site (dark theme, slate-blue accent). */
+/* Colours and fonts carried over from the original site (light beige and navy theme). */
 @theme inline {
-  --color-background: #0c1830; /* deep navy */
-  --color-foreground: #f3ead8;
-  --color-border: #27396a;
-  --color-card: #132549; /* lighter navy */
-  --color-primary: #e2cfa8; /* beige */
-  --color-primary-foreground: #0c1830;
-  --color-muted: #1c3160;
-  --color-muted-foreground: #b7ad9a;
+  --color-background: #efe6d2; /* beige paper */
+  --color-foreground: #14213d; /* navy ink */
+  --color-border: #d3c6a8;
+  --color-card: #f8f2e4; /* light cream */
+  --color-primary: #2a3f73; /* ink blue */
+  --color-primary-foreground: #f8f2e4;
+  --color-muted: #e4d9c0;
+  --color-muted-foreground: #4e5a76;
 
-  --font-sans: "Space Grotesk", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "DM Sans", sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-mono: "DM Mono", monospace;
 }
 
 @layer base {
@@ -24,7 +25,7 @@
   }
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    color-scheme: dark;
+    color-scheme: light;
   }
 }
 
