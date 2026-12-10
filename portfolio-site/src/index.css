@@ -2,14 +2,14 @@
 
 /* Colours and fonts carried over from the original site (dark theme, slate-blue accent). */
 @theme inline {
-  --color-background: hsl(225 9% 8%); /* #121316, was #0a0a0a */
-  --color-foreground: hsl(0 0% 100%);
-  --color-border: hsl(222 8% 18%);
-  --color-card: hsl(222 10% 11.5%); /* #1a1c20, was #111 */
-  --color-primary: hsl(210 25% 45%); /* slate blue */
-  --color-primary-foreground: hsl(0 0% 100%);
-  --color-muted: hsl(0 0% 13%);
-  --color-muted-foreground: hsl(0 0% 65%);
+  --color-background: #0c1830; /* deep navy */
+  --color-foreground: #f3ead8;
+  --color-border: #27396a;
+  --color-card: #132549; /* lighter navy */
+  --color-primary: #e2cfa8; /* beige */
+  --color-primary-foreground: #0c1830;
+  --color-muted: #1c3160;
+  --color-muted-foreground: #b7ad9a;
 
   --font-sans: "Space Grotesk", sans-serif;
   --font-mono: "JetBrains Mono", monospace;

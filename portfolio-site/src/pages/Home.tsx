@@ -151,7 +151,7 @@ export default function Home() {
                   style={{
                     fontSize: "clamp(3.5rem, 9vw, 8rem)",
                     background:
-                      "linear-gradient(135deg, #d1d5db 0%, #9ca3af 40%, #e5e7eb 70%, #6b7280 100%)",
+                      "linear-gradient(135deg, #f6ecd6 0%, #e2cfa8 40%, #fff6e2 70%, #b9a67f 100%)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
@@ -165,7 +165,7 @@ export default function Home() {
                   style={{
                     fontSize: "clamp(3.5rem, 9vw, 8rem)",
                     background:
-                      "linear-gradient(135deg, #93c5fd 0%, #60a5fa 35%, #a5b4fc 65%, #7dd3fc 100%)",
+                      "linear-gradient(135deg, #bccdec 0%, #9db7e0 35%, #c9d6f0 65%, #7f9bd0 100%)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
@@ -200,25 +200,25 @@ export default function Home() {
               transition={{ duration: 0.9, delay: 0.3, ease: "easeOut" }}
               className="flex flex-col gap-4 items-stretch sm:items-start lg:items-end"
             >
-              <div className="w-full sm:max-w-sm rounded-xl border border-border bg-card/80 backdrop-blur overflow-hidden shadow-[0_0_40px_rgba(100,149,237,0.08)]">
+              <div className="w-full sm:max-w-sm rounded-xl border border-border bg-card/80 backdrop-blur overflow-hidden shadow-[0_0_40px_rgba(232,214,176,0.08)]">
                 <div className="flex items-center gap-2 px-4 py-3 bg-background/60 border-b border-border">
-                  <span className="w-3 h-3 rounded-full bg-red-500/70"></span>
-                  <span className="w-3 h-3 rounded-full bg-yellow-500/70"></span>
-                  <span className="w-3 h-3 rounded-full bg-green-500/70"></span>
+                  <span className="w-3 h-3 rounded-full bg-[#d98e6b]/70"></span>
+                  <span className="w-3 h-3 rounded-full bg-[#d9b98a]/70"></span>
+                  <span className="w-3 h-3 rounded-full bg-[#e8d6b0]/70"></span>
                   <span className="font-mono text-xs text-muted-foreground ml-2">{INTRO_FILENAME}</span>
                 </div>
                 <div className="p-5 font-mono text-[13px] sm:text-sm leading-7">
                   <div>
-                    <span className="text-blue-400">class</span>{" "}
-                    <span className="text-green-400">Khadija</span>
+                    <span className="text-[#9db7e0]">class</span>{" "}
+                    <span className="text-[#e8d6b0]">Khadija</span>
                     <span className="text-muted-foreground">:</span>
                   </div>
                   <div className="ml-4">
-                    <span className="text-blue-400">def</span>{" "}
-                    <span className="text-yellow-300">__init__</span>
+                    <span className="text-[#9db7e0]">def</span>{" "}
+                    <span className="text-[#ead9a8]">__init__</span>
                     <span className="text-muted-foreground">(self):</span>
                   </div>
-                  <CodeLine name="age" value={<span className="text-green-300">18</span>} />
+                  <CodeLine name="age" value={<span className="text-[#f3e6c9]">18</span>} />
                   <CodeLine name="role" value={<Str>"Dev + Athlete"</Str>} />
                   <CodeLine
                     name="langs"
@@ -243,8 +243,8 @@ export default function Home() {
 
               <div className="flex gap-3 flex-wrap lg:justify-end">
                 {[
-                  { label: "Python", color: "text-blue-400 border-blue-400/30 bg-blue-400/5" },
-                  { label: TYPING_SPEED, color: "text-green-400 border-green-400/30 bg-green-400/5" },
+                  { label: "Python", color: "text-[#9db7e0] border-[#9db7e0]/30 bg-[#9db7e0]/5" },
+                  { label: TYPING_SPEED, color: "text-[#e8d6b0] border-[#e8d6b0]/30 bg-[#e8d6b0]/5" },
                   { label: "Software Dev", color: "text-primary border-primary/30 bg-primary/5" },
                 ].map((b) => (
                   <span key={b.label} className={`text-xs font-mono px-3 py-1.5 rounded-full border ${b.color}`}>
@@ -256,7 +256,7 @@ export default function Home() {
               <div className="hidden lg:block w-full max-w-sm rounded-xl overflow-hidden border border-border relative">
                 <img src="/revzone-car.jpeg" alt="RevZone sports car" className="w-full h-36 object-cover opacity-50" />
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent"></div>
-                <div className="absolute bottom-3 left-4 font-mono text-xs text-red-400">
+                <div className="absolute bottom-3 left-4 font-mono text-xs text-[#d98e6b]">
                   // RevZone — featured project
                 </div>
               </div>
@@ -357,7 +357,7 @@ export default function Home() {
                 transition={{ delay: i * 0.1, duration: 0.4 }}
                 className={`p-6 rounded-xl border ${
                   skill.learning ? "border-dashed border-primary/50 bg-primary/5" : "border-border bg-card"
-                } hover:shadow-[0_0_20px_rgba(100,149,237,0.1)] transition-all`}
+                } hover:shadow-[0_0_20px_rgba(232,214,176,0.1)] transition-all`}
               >
                 <div className="flex justify-between items-start mb-4">
                   <div className="p-3 bg-background rounded-lg border border-border">
@@ -496,14 +496,14 @@ export default function Home() {
 // ── Small helpers ─────────────────────────────────────────────────
 
 function Str({ children }: { children: React.ReactNode }) {
-  return <span className="text-amber-300">{children}</span>;
+  return <span className="text-[#d9b98a]">{children}</span>;
 }
 
 function CodeLine({ name, value }: { name: string; value: React.ReactNode }) {
   return (
     <div className="ml-8">
       <span className="text-muted-foreground">self.</span>
-      <span className="text-orange-300">{name}</span> <span className="text-muted-foreground">= </span>
+      <span className="text-[#e0b98c]">{name}</span> <span className="text-muted-foreground">= </span>
       {value}
     </div>
   );
@@ -511,31 +511,31 @@ function CodeLine({ name, value }: { name: string; value: React.ReactNode }) {
 
 const ACCENTS = {
   red: {
-    bar: "bg-gradient-to-r from-red-500 via-red-400/60 to-primary/40",
-    box: "bg-red-500/10 text-red-400 border-red-500/20",
-    text: "text-red-400",
-    tag: "bg-red-500/5 border-red-500/25 text-red-400",
-    solid: "bg-red-400 hover:bg-red-300",
-    btn: "border-red-500/40 hover:border-red-400 hover:text-red-400 hover:bg-red-500/10",
-    card: "border-red-500/25 shadow-[0_0_30px_rgba(239,68,68,0.10)] hover:border-red-500/50 hover:shadow-[0_0_45px_rgba(239,68,68,0.22)]",
+    bar: "bg-gradient-to-r from-[#d98e6b] via-[#d98e6b]/60 to-primary/40",
+    box: "bg-[#d98e6b]/10 text-[#d98e6b] border-[#d98e6b]/20",
+    text: "text-[#d98e6b]",
+    tag: "bg-[#d98e6b]/5 border-[#d98e6b]/25 text-[#d98e6b]",
+    solid: "bg-[#d98e6b] hover:bg-[#e5a88b]",
+    btn: "border-[#d98e6b]/40 hover:border-[#d98e6b] hover:text-[#d98e6b] hover:bg-[#d98e6b]/10",
+    card: "border-[#d98e6b]/25 shadow-[0_0_30px_rgba(217,142,107,0.10)] hover:border-[#d98e6b]/50 hover:shadow-[0_0_45px_rgba(217,142,107,0.22)]",
   },
   blue: {
-    bar: "bg-gradient-to-r from-[#569cd6] via-[#569cd6]/60 to-primary/30",
-    box: "bg-[#569cd6]/10 text-[#569cd6] border-[#569cd6]/25",
-    text: "text-[#569cd6]",
-    tag: "bg-[#569cd6]/5 border-[#569cd6]/25 text-[#569cd6]",
-    solid: "bg-[#569cd6] hover:bg-[#7ab3e3]",
-    btn: "border-[#569cd6]/40 hover:border-[#569cd6] hover:text-[#569cd6] hover:bg-[#569cd6]/10",
-    card: "border-[#569cd6]/25 shadow-[0_0_30px_rgba(86,156,214,0.10)] hover:border-[#569cd6]/50 hover:shadow-[0_0_45px_rgba(86,156,214,0.22)]",
+    bar: "bg-gradient-to-r from-[#e8d6b0] via-[#e8d6b0]/60 to-primary/30",
+    box: "bg-[#e8d6b0]/10 text-[#e8d6b0] border-[#e8d6b0]/25",
+    text: "text-[#e8d6b0]",
+    tag: "bg-[#e8d6b0]/5 border-[#e8d6b0]/25 text-[#e8d6b0]",
+    solid: "bg-[#e8d6b0] hover:bg-[#f3e6c9]",
+    btn: "border-[#e8d6b0]/40 hover:border-[#e8d6b0] hover:text-[#e8d6b0] hover:bg-[#e8d6b0]/10",
+    card: "border-[#e8d6b0]/25 shadow-[0_0_30px_rgba(232,214,176,0.10)] hover:border-[#e8d6b0]/50 hover:shadow-[0_0_45px_rgba(232,214,176,0.22)]",
   },
   green: {
-    bar: "bg-gradient-to-r from-[#4ec9b0] via-[#4ec9b0]/60 to-primary/30",
-    box: "bg-[#4ec9b0]/10 text-[#4ec9b0] border-[#4ec9b0]/25",
-    text: "text-[#4ec9b0]",
-    tag: "bg-[#4ec9b0]/5 border-[#4ec9b0]/25 text-[#4ec9b0]",
-    solid: "bg-[#4ec9b0] hover:bg-[#72dac5]",
-    btn: "border-[#4ec9b0]/40 hover:border-[#4ec9b0] hover:text-[#4ec9b0] hover:bg-[#4ec9b0]/10",
-    card: "border-[#4ec9b0]/25 shadow-[0_0_30px_rgba(78,201,176,0.10)] hover:border-[#4ec9b0]/50 hover:shadow-[0_0_45px_rgba(78,201,176,0.22)]",
+    bar: "bg-gradient-to-r from-[#9db7e0] via-[#9db7e0]/60 to-primary/30",
+    box: "bg-[#9db7e0]/10 text-[#9db7e0] border-[#9db7e0]/25",
+    text: "text-[#9db7e0]",
+    tag: "bg-[#9db7e0]/5 border-[#9db7e0]/25 text-[#9db7e0]",
+    solid: "bg-[#9db7e0] hover:bg-[#bccdec]",
+    btn: "border-[#9db7e0]/40 hover:border-[#9db7e0] hover:text-[#9db7e0] hover:bg-[#9db7e0]/10",
+    card: "border-[#9db7e0]/25 shadow-[0_0_30px_rgba(157,183,224,0.10)] hover:border-[#9db7e0]/50 hover:shadow-[0_0_45px_rgba(157,183,224,0.22)]",
   },
 };
 
@@ -601,8 +601,8 @@ function ProjectCard({ project: p, index }: { project: Project; index: number })
               </span>
             ))}
             {p.extraBadge && (
-              <span className="text-xs font-mono px-3 py-1 bg-green-500/5 border border-green-500/20 text-green-400 rounded flex items-center gap-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-green-400 inline-block"></span>
+              <span className="text-xs font-mono px-3 py-1 bg-[#e8d6b0]/5 border border-[#e8d6b0]/20 text-[#e8d6b0] rounded flex items-center gap-1">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#e8d6b0] inline-block"></span>
                 {p.extraBadge}
               </span>
             )}
